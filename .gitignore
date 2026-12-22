@@ -12,9 +12,10 @@
 
 !/figures/
 /figures/*
+!/figures/cap-demonstration.png
+!/figures/cap-result.png
 !/figures/comparison.svg
 !/figures/forma.svg
-!/figures/material-transfer.webp
 !/figures/regions.svg
 !/figures/score-change.svg
 

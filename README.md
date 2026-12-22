@@ -6,21 +6,24 @@
 
 [Model design](notes/model.md) · [Results](notes/evaluation.md) · [Code](studies/) · [Metrics](evidence/summary.json)
 
-## Material transfer across shapes
+## Checkerboard transfer
 
-The chair demonstrates the change from plain linen to ribbed teal velvet. The bench below shows how that fabric should fit a longer seat with rounded ends.
+The demonstration adds a checkerboard to a cap’s brim. On a second cap, FORMA has to fit the pattern to a different curve while preserving the crown and background.
 
-![AI-generated illustration. Above, an armchair changes from oatmeal linen to ribbed teal velvet. Below, a rounded bench illustrates the intended transfer of the same fabric.](figures/material-transfer.webp)
+<p align="center">
+  <img src="figures/cap-demonstration.png" width="384" alt="Demonstration. A plain blue cap before and after the addition of a black-and-white checkerboard to its brim.">
+  <img src="figures/cap-result.png" width="384" alt="Transfer. A different blue cap and the V3 Analytical prediction, with the checks following the curve of its brim.">
+</p>
 
-<sub>AI-generated illustration of the editing goal. No FORMA predictions are shown.</sub>
+<sub>Selected development example · Original 256 × 256 inputs and unretouched V3 Analytical prediction.</sub>
 
-A simple recoloring would leave the original weave visible. The velvet ribs should follow the curve of the bench and catch the light, while the wooden frame and surrounding room stay untouched.
+The checkerboard follows the curve of the brim and becomes less regular near the left edge. FORMA changed **4,903 pixels** and preserved the other 60,633 exactly.
 
 ## What the model learns
 
 FORMA learns to locate subjects using annotated masks and features from frozen vision transformers. The training set contains no edited target images. Each demonstration defines the change to apply.
 
-[Locating the subject and deciding where to edit](notes/model.md#from-correspondence-to-construction) are separate decisions. Reupholstering the bench affects only its fabric. Adding a handle to a vessel can require changing pixels beyond its original outline.
+[Locating the subject and deciding where to edit](notes/model.md#from-correspondence-to-construction) are separate decisions. The checkerboard belongs on just one part of the cap. Adding a handle to a vessel can require changing pixels beyond its original outline.
 
 ## Three generations of FORMA
 
@@ -47,4 +50,4 @@ Both V3 variants predicted the same locations. Analytical rendering scored highe
 
 The [Python studies](studies/) examine pixel preservation, edit transfer and family-level comparisons. They include [tests](tests/) on synthetic examples and aggregate results.
 
-The full model, fitted parameters and source data remain private. [Scope and credits](NOTICE.md)
+The full model, fitted parameters and remaining data stay private. [Scope and credits](NOTICE.md)
