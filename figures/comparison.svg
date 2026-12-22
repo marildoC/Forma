@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="398" viewBox="0 0 1200 398" role="img" aria-labelledby="title description">
   <title id="title">Paired local scores, V3 Analytical minus V2</title>
   <desc id="description">Horizontal intervals show the middle 95 percent of whole-family resamples. The pooled difference is positive. Both the pooled and later ranges include zero.</desc>
   <rect width="1200" height="398" fill="#101f34"/>

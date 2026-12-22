@@ -4,6 +4,7 @@
 
 These small Python and NumPy studies isolate measurements from the project. Every example here uses invented values. No predictions or model assets are needed.
 
+
 ### A correct center can belong to empty space
 
 Two handles sit on opposite sides of a pot. Their joint centroid falls between them. A patch at that center can have **zero** overlap with the handles and still give the same point. A separate exterior check compares every RGB pixel outside a declared region, including single-channel changes.

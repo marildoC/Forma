@@ -108,12 +108,14 @@
       "seed": 35872
     }
   },
+
   "delivery": {
     "rows": 99,
     "minimax_replays": 99,
     "protected_pixels": 5538526,
     "changed_outside_intervention": 0
   },
+
   "competition": {
     "benchmark": "CH2",
     "configuration": "V3 Analytical",

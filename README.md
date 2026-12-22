@@ -8,6 +8,7 @@
 
 [Model design](notes/model.md) · [Results](notes/evaluation.md) · [Code](studies/) · [Metrics](evidence/summary.json)
 
+
 ## What the model learns
 
 FORMA learns to locate subjects using annotated masks and features from frozen vision transformers. The training set contains no edited target images. The model must infer the requested change from each demonstration.

@@ -8,6 +8,7 @@ The painted vase shows both the landscape and the way it curves around a narrow 
 
 *Task illustration. The narrow vase and wide jug are drawings.*
 
+
 ## Inputs and outputs
 
 Each problem supplies three RGB images and a source mask. The images are 256 × 256 pixels. The model returns a point in the original receiving image and an edited RGB image of the same size.

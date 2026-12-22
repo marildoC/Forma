@@ -1,3 +1,4 @@
+# FORMA
 """Geometry and output checks adapted from FORMA's evaluation code.
 
 Masks use [row, column] indexing. Points use (x, y) in pixel coordinates.

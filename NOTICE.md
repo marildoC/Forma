@@ -10,6 +10,7 @@ The repository contains model notes, aggregate results and selected evaluation c
 
 Reproducing the competition entry requires the private implementation, fitted parameters, configuration and source data.
 
+
 ## Acknowledgments
 
 The project builds on work by the authors and maintainers of DINOv2, DINOv3, MARCO, Segment Anything, SAM 2, LaMa, CLIP and LPIPS. The optional editing path studied in V3 Integrated also used Qwen3-VL and FLUX.2 Klein. The CH2 organizers defined the task and scoring criteria.

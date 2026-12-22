@@ -1,3 +1,4 @@
+# FORMA
 """Paired score comparisons that retain the dependence within subject families."""
 
 from dataclasses import dataclass

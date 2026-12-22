@@ -4,6 +4,7 @@
 
 The **FM** entry used **V3 Analytical**. Its reported score of **0.68854** placed it **6th** on the CH2 private leaderboard. The comparisons below come from a separate local evaluation.
 
+
 ## Where the gain came from
 
 The local reconstruction gives 30% weight to point localization, 50% to the transfer of the demonstrated change and 20% to background preservation. Transfer compares changes in masked CLIP embeddings. Preservation uses a perceptual distance based on LPIPS.

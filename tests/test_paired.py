@@ -1,3 +1,4 @@
+# FORMA
 """Small cases where the statistical unit changes the conclusion."""
 
 import unittest
