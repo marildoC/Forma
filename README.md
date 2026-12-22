@@ -1,23 +1,30 @@
 ![FORMA · Image editing by example. A sunset painted on a vase follows the curve of a wider jug, leaving its handle bare.](figures/forma.svg)
 
-<sub>Concept illustration of the task. The source mask is omitted for clarity.</sub>
+<sub>Task illustration · Source mask omitted for clarity.</sub>
 
-**FORMA** transfers visual edits between subjects without a text prompt. Given a single before-and-after pair and a source mask, it locates the corresponding subject in a new image and adapts the edit to its shape and appearance.
-
-**V3 Analytical** placed **6th** on the CH2 private leaderboard with a score of **0.68854**.
+**FORMA** transfers visual edits between subjects without a text prompt. Given one before-and-after pair and a mask marking the source subject, it finds the corresponding subject in a new image and adapts the edit to its shape and appearance.
 
 [Model design](notes/model.md) · [Results](notes/evaluation.md) · [Code](studies/) · [Metrics](evidence/summary.json)
 
+## Material transfer across shapes
+
+The chair demonstrates the change from plain linen to ribbed teal velvet. The bench below shows how that fabric should fit a longer seat with rounded ends.
+
+![AI-generated illustration. Above, an armchair changes from oatmeal linen to ribbed teal velvet. Below, a rounded bench illustrates the intended transfer of the same fabric.](figures/material-transfer.webp)
+
+<sub>AI-generated illustration of the editing goal. No FORMA predictions are shown.</sub>
+
+A simple recoloring would leave the original weave visible. The velvet ribs should follow the curve of the bench and catch the light, while the wooden frame and surrounding room stay untouched.
 
 ## What the model learns
 
-FORMA learns to locate subjects using annotated masks and features from frozen vision transformers. The training set contains no edited target images. The model must infer the requested change from each demonstration.
+FORMA learns to locate subjects using annotated masks and features from frozen vision transformers. The training set contains no edited target images. Each demonstration defines the change to apply.
 
-The model treats [locating the subject and deciding where to edit](notes/model.md#from-correspondence-to-construction) as separate problems. The sunset should wrap around the jug and leave its handle bare. Adding a handle to a vessel would require changing pixels beyond its original outline.
+[Locating the subject and deciding where to edit](notes/model.md#from-correspondence-to-construction) are separate decisions. Reupholstering the bench affects only its fabric. Adding a handle to a vessel can require changing pixels beyond its original outline.
 
 ## Three generations of FORMA
 
-The scores below use a local reconstruction of the CH2 metric on 99 training examples. Five-fold cross-validation kept each subject family in a single fold.
+**V3 Analytical** is the final model. The local comparison uses 99 training examples and a reconstructed metric. Five-fold cross-validation keeps every subject family in a single fold.
 
 | Model | Approach | Local score |
 | :--- | :--- | ---: |
@@ -34,10 +41,10 @@ Background preservation declined slightly. In a [separate audit of 99 delivered 
 
 ### Why analytical rendering?
 
-Both V3 variants predicted the same locations. In the [six cases](notes/evaluation.md#the-six-substitutions) where V3 Integrated selected a generated edit, analytical rendering scored higher each time. Visual review revealed a limitation of the metric. In one case, the generated edit preserved a laughing expression while the higher-scoring analytical result distorted the eyes and mouth.
+Both V3 variants predicted the same locations. Analytical rendering scored higher on [all six examples](notes/evaluation.md#the-six-substitutions) where V3 Integrated selected a generated edit. One case illustrates the metric’s limits. The generated edit preserved a laughing expression while the higher-scoring analytical result distorted the eyes and mouth.
 
 ## Evaluation code
 
 The [Python studies](studies/) examine pixel preservation, edit transfer and family-level comparisons. They include [tests](tests/) on synthetic examples and aggregate results.
 
-The full model, fitted parameters and competition data remain private. [Scope and credits](NOTICE.md)
+The full model, fitted parameters and source data remain private. [Scope and credits](NOTICE.md)

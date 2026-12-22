@@ -1,9 +1,8 @@
 [FORMA](../README.md) / Evaluation
 
-# What changed the result?
+# Evaluating edit transfer
 
-The **FM** entry used **V3 Analytical**. Its reported score of **0.68854** placed it **6th** on the CH2 private leaderboard. The comparisons below come from a separate local evaluation.
-
+The local comparison asks how accurately each model locates the subject, transfers the demonstrated change and preserves the surrounding scene. A separate audit checks the delivered images for unintended changes outside the selected edit regions.
 
 ## Where the gain came from
 
@@ -52,4 +51,4 @@ There is an important counterexample. In an unblinded visual review, a generated
 
 The separate deployment audit verified 99 encoded predictions and replayed all 99 final choices. Across **5,538,526** pixels outside the declared edit regions, **zero** changed. This check compares the delivered image with its input outside a region the model selected. The local perceptual metric uses an annotated region. The two boundaries can disagree.
 
-The [aggregate record](../evidence/summary.json) separates local evaluation, delivery checks and the reported competition result. [Arithmetic tests](../tests/test_evidence.py) check the published totals. The [paired analysis](../studies/paired.py) implements the family resampling calculation on supplied measurements. Individual competition predictions and training records remain private.
+The [aggregate record](../evidence/summary.json) separates the local comparison from the delivery audit. [Arithmetic tests](../tests/test_evidence.py) check the published totals. The [paired analysis](../studies/paired.py) implements the family resampling calculation on supplied measurements. Individual predictions and training records remain private.

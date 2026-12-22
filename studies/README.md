@@ -21,6 +21,6 @@ For a demonstrated feature change of $(2, 0)$, a realized change of $(1, 0)$ sco
 
 Three examples of one subject family each improve by 0.10. A single example of a second family declines by 0.20. The average example gains **0.025**. The average family loses **0.05**.
 
-The study keeps the competition's per-example weighting but resamples entire families together. The distinction matters whenever a subject appears repeatedly.
+The study gives each example equal weight and resamples entire subject families together. The distinction matters whenever a subject appears repeatedly.
 
 [Paired comparisons](paired.py) · [Grouped cases](../tests/test_paired.py) · [Results and limitations](../notes/evaluation.md)

@@ -114,14 +114,5 @@
     "minimax_replays": 99,
     "protected_pixels": 5538526,
     "changed_outside_intervention": 0
-  },
-
-  "competition": {
-    "benchmark": "CH2",
-    "configuration": "V3 Analytical",
-    "team": "FM",
-    "private_score": 0.68854,
-    "rank": 6,
-    "source": "Team-reported private leaderboard result"
   }
 }
