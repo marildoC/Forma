@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-labelledby="title description">
+  <title id="title">V3 Analytical versus V2 on the local evaluation</title>
+  <desc id="description">Weighted changes in local score. Transfer +0.005056, Localization +0.002362, Preservation −0.000444. Overall change +0.006974. Values are rounded.</desc>
+  <rect width="1200" height="376" rx="22" fill="#f3f5f2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#10223a">
+    <text x="44" y="58" font-size="35" font-weight="bold" letter-spacing="-.5">V3 Analytical − V2</text>
+    <text x="1156" y="57" font-size="31" text-anchor="end" fill="#40566b">Weighted change in local score</text>
+    <path d="M44 88 H1156" stroke="#c1cdcf" stroke-width="1.5"/>
+    <path d="M402 111 V339" stroke="#476177" stroke-width="2"/>
+    <path d="M602 111 V339 M802 111 V339" stroke="#bdc9cb" stroke-dasharray="4 7" stroke-width="1.5"/>
+    <g transform="translate(0 147)">
+      <text x="44" y="10" font-size="34">Transfer</text>
+      <rect x="402.00" y="-15" width="505.58" height="30" fill="#087b80" rx="4"/>
+      <text x="1156" y="10" font-size="35" font-family="Consolas, 'Courier New', monospace" font-weight="bold" text-anchor="end" fill="#00686f">+0.005056</text>
+    </g>
+    <g transform="translate(0 226)">
+      <text x="44" y="10" font-size="34">Localization</text>
+      <rect x="402.00" y="-15" width="236.22" height="30" fill="#087b80" rx="4"/>
+      <text x="1156" y="10" font-size="35" font-family="Consolas, 'Courier New', monospace" font-weight="bold" text-anchor="end" fill="#00686f">+0.002362</text>
+    </g>
+    <g transform="translate(0 305)">
+      <text x="44" y="10" font-size="34">Preservation</text>
+      <rect x="357.58" y="-15" width="44.42" height="30" fill="#d65d31" rx="4"/>
+      <text x="1156" y="10" font-size="35" font-family="Consolas, 'Courier New', monospace" font-weight="bold" text-anchor="end" fill="#aa3f1f">−0.000444</text>
+    </g>
+  </g>
+</svg>

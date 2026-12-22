@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="480" viewBox="0 0 1240 480" role="img" aria-labelledby="title description">
-  <title id="title">FORMA — Visual edit transfer from one demonstration</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="488" viewBox="0 0 1240 488" role="img" aria-labelledby="title description">
+  <title id="title">FORMA — Image editing by example</title>
   <desc id="description">Concept illustration. A landscape on a narrow vase is adapted to the curvature of a round jug. Its handle is left intact. These are original drawings.</desc>
   <defs>
     <linearGradient id="clay">
@@ -53,10 +53,35 @@
       <ellipse rx="101" ry="9" fill="#091426"/>
       <ellipse rx="61" ry="6" fill="#030b18"/>
     </g>
+    <linearGradient id="ocean" x1="0" x2="1" y1="0" y2=".4">
+      <stop stop-color="#0e1c32"/>
+      <stop offset="1" stop-color="#10263e"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#459da8" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#287780" stop-opacity="0"/>
+    </radialGradient>
+    <path id="dotrow" d="M46 165h.1 M70 165h.1 M94 165h.1 M118 165h.1 M142 165h.1 M166 165h.1 M190 165h.1 M214 165h.1 M238 165h.1 M262 165h.1 M286 165h.1 M310 165h.1 M334 165h.1 M358 165h.1 M382 165h.1 M406 165h.1 M430 165h.1 M454 165h.1 M478 165h.1 M502 165h.1 M526 165h.1 M550 165h.1 M574 165h.1"/>
+    <g id="grid">
+      <use xlink:href="#dotrow" y="0"/>
+      <use xlink:href="#dotrow" y="24"/>
+      <use xlink:href="#dotrow" y="48"/>
+      <use xlink:href="#dotrow" y="72"/>
+      <use xlink:href="#dotrow" y="96"/>
+      <use xlink:href="#dotrow" y="120"/>
+      <use xlink:href="#dotrow" y="144"/>
+      <use xlink:href="#dotrow" y="168"/>
+      <use xlink:href="#dotrow" y="192"/>
+      <use xlink:href="#dotrow" y="216"/>
+      <use xlink:href="#dotrow" y="240"/>
+    </g>
   </defs>
-
-  <rect width="1240" height="480" fill="#101f34"/>
-  <g transform="translate(52 42)" fill="#fff3dc" fill-rule="evenodd">
+  <rect width="1240" height="488" fill="url(#ocean)" rx="22"/>
+  <ellipse cx="929" cy="298" rx="310" ry="186" fill="url(#aura)"/>
+  <g stroke="#82b3cc" stroke-width="2.2" stroke-linecap="round" opacity=".19">
+    <use xlink:href="#grid"/><use xlink:href="#grid" x="620"/>
+  </g>
+  <g transform="translate(49 43) scale(.91)" fill="#fff3dc" fill-rule="evenodd">
     <path d="M0 0 H54 V13 H15 V28 H47 V41 H15 V67 H0Z"/>
     <path d="M99 0 A33.5 33.5 0 1 1 99 67 A33.5 33.5 0 1 1 99 0 M99 14 A19.5 19.5 0 1 0 99 53 A19.5 19.5 0 1 0 99 14"/>
     <path d="M148 0 H178 C209 0 212 36 191 43 L210 67 H192 L175 46 H163 V67 H148Z M163 13 V33 H177 C192 33 192 13 177 13Z"/>
@@ -64,35 +89,36 @@
     <path d="M307 67 L335 0 H352 L380 67 H364 L358 52 H329 L323 67Z M334 39 H353 L343.5 15Z"/>
     <circle cx="398" cy="59" r="8" fill="#ff9168"/>
   </g>
-  <text x="1187" y="91" fill="#eedfc9" font-family="Georgia, serif" font-size="33" text-anchor="end">Visual edit transfer from one demonstration</text>
-  <g stroke="#415165" fill="none">
-    <path d="M52 144 H1188 M620 184 V438"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="1191" y="89" font-size="46" font-weight="bold" letter-spacing="-1.35" fill="#f3f5f6" text-anchor="end">Image editing by example</text>
+    <path d="M48 143H1192 M620 143V451" stroke="#43566b" fill="none" stroke-width="1.5"/>
+    <path d="M610 143H630 M620 133V153" stroke="#96b9c3" stroke-width="2" fill="none"/>
+    <g font-size="31" text-anchor="middle" fill="#d0e3eb">
+      <text x="312" y="453">Example pair</text>
+      <text x="930" y="453">Transfer goal</text>
+    </g>
   </g>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="3.1" fill="#a4bdcb" text-anchor="middle">
-    <text x="328" y="195">DEMONSTRATION</text>
-    <text x="908" y="195">TRANSFER</text>
-  </g>
-  <g transform="translate(182 219)">
+  <g transform="translate(174 171) scale(1.04)">
     <use xlink:href="#shadow" y="217"/>
     <use xlink:href="#vase" fill="url(#clay)"/>
     <use xlink:href="#tallLip"/>
   </g>
-  <use xlink:href="#arrow" transform="translate(328 339)"/>
-  <g transform="translate(474 219)">
+  <use xlink:href="#arrow" transform="translate(312 292)"/>
+  <g transform="translate(450 171) scale(1.04)">
     <use xlink:href="#shadow" y="217"/>
     <use xlink:href="#vase" fill="url(#clay)"/>
     <g clip-path="url(#tall)"><use xlink:href="#landscape" transform="scale(.76 1)"/></g>
     <use xlink:href="#vase" fill="url(#shade)"/>
     <use xlink:href="#tallLip"/>
   </g>
-  <g transform="translate(743 219)">
+  <g transform="translate(748 171) scale(1.04)">
     <use xlink:href="#shadow" y="217"/>
     <use xlink:href="#handle"/>
     <use xlink:href="#jug" fill="url(#clay)"/>
     <use xlink:href="#roundLip"/>
   </g>
-  <use xlink:href="#arrow" transform="translate(916 339)"/>
-  <g transform="translate(1043 219)">
+  <use xlink:href="#arrow" transform="translate(926 292)"/>
+  <g transform="translate(1064 171) scale(1.04)">
     <use xlink:href="#shadow" y="217"/>
     <use xlink:href="#handle"/>
     <use xlink:href="#jug" fill="url(#clay)"/>
