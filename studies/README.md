@@ -10,7 +10,7 @@ Two handles sit on opposite sides of a pot. Their joint centroid falls between t
 
 [Geometry and pixel audit](regions.py) · [Synthetic cases](../tests/test_studies.py)
 
-### Doubling a change can leave its score unchanged
+### A stronger edit can earn the same score
 
 For a demonstrated feature change of $(2, 0)$, a realized change of $(1, 0)$ scores **0.5**. Both $(2, 0)$ and $(6, 0)$ score **1.0**. The measurement discounts a weak response and saturates in the other direction. It cannot certify that the intensity of a color is correct.
 

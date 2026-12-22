@@ -2,11 +2,13 @@
 
 # Project scope and credits
 
-FORMA presents Team FM's work on visual transformation by demonstration in the CH2 challenge. Maintained by [@marildoC](https://github.com/marildoC).
+FORMA is a computer vision project on image editing by example. The CH2 leaderboard lists the competition entry as **FM**.
 
-The repository contains original illustrations, model notes, aggregate results and selected evaluation code adapted for independent inspection. The tests use synthetic inputs and published totals. The illustrations explain the task and model decisions. They are drawn examples, separate from model predictions.
+Maintainer · [@marildoC](https://github.com/marildoC)
 
-The full implementation, learned states, operational settings, original data and submission artifacts remain private. The materials here are insufficient to reproduce the competition entry.
+The repository contains model notes, aggregate results and selected evaluation code. Tests use synthetic inputs and published totals. The ceramic illustrations are original drawings of the task. Model predictions remain private.
+
+Reproducing the competition entry requires the private implementation, fitted parameters, configuration and source data.
 
 ## Acknowledgments
 

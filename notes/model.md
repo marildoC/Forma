@@ -1,14 +1,14 @@
 [FORMA](../README.md) / Model design
 
-# How much of the demonstration should travel?
+# Transferring an edit between subjects
 
-The change in a demonstration mixes two kinds of information. A pattern tells us what to transfer. The appearance of the original surface tells us how that pattern happened to look on one object. Transferring both indiscriminately can erase the identity of the receiver.
+The painted vase shows both the landscape and the way it curves around a narrow surface. Copying that patch onto a wider jug would also copy the vase’s curvature. The goal is to preserve the motif while adapting it to the jug.
 
 ![Two vessels receiving the same motif across different widths.](../figures/forma.svg)
 
 *Task illustration. The narrow vase and wide jug are drawings.*
 
-## The visual contract
+## Inputs and outputs
 
 Each problem supplies three RGB images and a source mask. The images are 256 × 256 pixels. The model returns a point in the original receiving image and an edited RGB image of the same size.
 
@@ -22,7 +22,7 @@ Each problem supplies three RGB images and a source mask. The images are 256 × 
 
 Training provides target masks, but no correct edited version of the receiving image. That distinction shapes how FORMA uses its evidence.
 
-- **Across examples**, pretrained networks provide visual correspondence, segmentation and scene completion. We learn how to calibrate the spatial evidence against the training masks. The networks remain frozen.
+- **Across examples**, frozen pretrained networks provide visual correspondence, segmentation and scene completion. FORMA learns how to interpret the spatial evidence by comparing it with annotated training masks.
 - **Within an example**, the model estimates the requested change from the before-and-after pair. No text instruction is supplied. The receiving scene constrains the surfaces, boundaries and appearance of the result.
 
 For instance, a training mask can teach the model how much of a bird belongs to the target. It cannot say which markings should pass from one wing to another. That evidence has to come from the demonstration.
@@ -31,7 +31,7 @@ For instance, a training mask can teach the model how much of a bird belongs to 
 
 ### V1 · Locate a counterpart
 
-The first generation compares visual features across images and uses segmentation evidence to identify a likely counterpart. A learned calibration converts those measurements into spatial evidence. A constrained image construction then proposes changes on the receiving subject.
+V1 compares visual features across images and uses segmentation to identify a likely counterpart. A learned calibration estimates where the target lies. The renderer uses that estimate to constrain the edit.
 
 A point provides a compact localization answer. It loses information about disconnected parts. Two handles and a patch between them can have exactly the same centroid while sharing no pixels. This case is captured in the [geometry tests](../tests/test_studies.py).
 
@@ -51,12 +51,12 @@ V3 considers how several spatial interpretations agree, including alternatives t
 
 Two configurations share this spatial interpretation.
 
-- **Integrated** can propose an edit through a visual-language reader and an image editor. A generated result may replace the ordinary construction when the evidence supports it.
-- **Analytical** uses the surface and reconstruction paths for every problem. Pretrained visual features and learned calibration still inform the result. The word *analytical* describes how the transformation is constructed.
+- **Integrated** can use a vision-language model and a generative image editor to propose an alternative to the analytical rendering.
+- **Analytical** always constructs the edit from estimates of surface appearance and visibility in the new scene. Pretrained visual features and learned calibration still guide localization.
 
 Both configurations refine the proposed appearance and evaluate the delivered pixels. Their [matched comparison](evaluation.md#the-six-substitutions) isolates the effect of the optional substitution with the spatial evidence held fixed.
 
-## The boundary of a guarantee
+## What pixel preservation guarantees
 
 Let $T$ be the original receiver, $Y$ the delivered image and $H$ a declared set of editable pixels. A valid delivery satisfies
 

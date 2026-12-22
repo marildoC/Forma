@@ -2,7 +2,7 @@
 
 # What changed the result?
 
-**V3 Analytical** was the final competition model. Team FM reported **0.68854** and **6th place** on the CH2 private leaderboard. That result measures one entry. The comparisons below come from a separate local evaluation.
+The **FM** entry used **V3 Analytical**. Its reported score of **0.68854** placed it **6th** on the CH2 private leaderboard. The comparisons below come from a separate local evaluation.
 
 ## Where the gain came from
 
@@ -36,7 +36,7 @@ The image contribution combines transfer and preservation. Its sign held across 
 
 ## The six substitutions
 
-V3 Integrated used its optional generated edit on six examples. We reconstructed the analytical alternative on those same examples, holding the target point, region hypotheses, their weights, the family fit and the adjustment budget fixed. Two unchanged controls reproduced the original results. The other 93 examples already used analytical construction.
+V3 Integrated selected a generated edit on six examples. A matched comparison rendered those same examples analytically with the same target point, region estimates, fitted parameters and adjustment budget. Two unchanged controls reproduced the original results. The other 93 examples already used analytical rendering.
 
 | Mean image contribution on the six cases | Analytical | Integrated |
 | :--- | ---: | ---: |
