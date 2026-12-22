@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="480" viewBox="0 0 1240 480" role="img" aria-labelledby="title description">
+  <title id="title">FORMA — Visual edit transfer from one demonstration</title>
+  <desc id="description">Concept illustration. A landscape on a narrow vase is adapted to the curvature of a round jug. Its handle is left intact. These are original drawings.</desc>
+  <defs>
+    <linearGradient id="clay">
+      <stop stop-color="#b5ac9f"/><stop offset=".14" stop-color="#e4d7bf"/>
+      <stop offset=".35" stop-color="#fff5df"/><stop offset=".7" stop-color="#ecdfc8"/>
+      <stop offset="1" stop-color="#b1a99e"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#071831" stop-opacity=".36"/><stop offset=".29" stop-color="#fff" stop-opacity=".09"/>
+      <stop offset=".53" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#071831" stop-opacity=".37"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b3e8ec"/><stop offset="1" stop-color="#f8d7a1"/>
+    </linearGradient>
+    <path id="vase" d="M-32 6 Q-21 45 -44 69 C-80 104 -59 157 -51 201 Q-49 215 -41 216 Q0 221 41 216 Q49 215 51 201 C59 157 80 104 44 69 Q21 45 32 6Z"/>
+    <path id="jug" d="M-64 44 Q-47 64 -69 91 C-109 139 -83 187 -50 213 Q-44 219 0 219 Q44 219 50 213 C83 187 109 139 69 91 Q47 64 57 44Z"/>
+    <clipPath id="tall"><use xlink:href="#vase"/></clipPath>
+    <clipPath id="round"><use xlink:href="#jug"/></clipPath>
+    <g id="handle">
+      <path d="M57 78 C136 45 143 147 74 157" stroke="#978f85" stroke-width="21" fill="none"/>
+      <path d="M57 76 C136 43 143 145 74 155" stroke="url(#clay)" stroke-width="18" fill="none"/>
+    </g>
+    <g id="tallLip">
+      <ellipse cx="0" cy="6" rx="33" ry="6" fill="#efe4d2"/>
+      <ellipse cx="0" cy="5.6" rx="27" ry="3.7" fill="#887b70"/>
+      <path d="M-29 17 Q0 22 29 17 M-28 22 Q0 27 28 22" fill="none" stroke="#b3a995" opacity=".57"/>
+    </g>
+    <g id="roundLip">
+      <path d="M-64 44 Q-49 28 18 34 Q66 36 57 44 Q27 58 -64 44" fill="#fff3da"/>
+      <path d="M-56 43 Q-38 32 20 37 Q68 39 42 45 Q12 51 -56 43" fill="#837a73"/>
+      <path d="M-56 55 Q0 66 54 55" stroke="#ad9e89" opacity=".68" fill="none"/>
+    </g>
+    <g id="landscape">
+      <path d="M-98 66 Q0 88 98 66 V190 Q0 212 -98 190Z" fill="url(#sky)"/>
+      <circle cx="21" cy="119" r="23" fill="#fa623b"/>
+      <path d="M-98 98 L-68 100 Q-32 96 -9 122 Q13 147 48 124 Q76 106 98 111 V192 Q0 213 -98 192Z" fill="#3989a7"/>
+      <path d="M-98 133 Q-61 116 -27 137 Q5 161 36 142 Q70 122 98 132 V191 Q0 212 -98 191Z" fill="#14489b"/>
+      <path d="M-98 175 Q-54 143 -10 167 T98 149 V190 Q0 212 -98 190Z" fill="#132f69"/>
+      <g fill="none" stroke="#fff1d2" stroke-linecap="round" stroke-width="2.2">
+        <path d="M-98 161 Q-54 129 -10 153 T98 135"/>
+        <path d="M-98 168 Q-54 136 -10 160 T98 142"/>
+        <path d="M-98 175 Q-54 143 -10 167 T98 149"/>
+      </g>
+      <path d="M-98 182 Q0 203 98 182" stroke="#ffb359" stroke-width="5" fill="none"/>
+      <path d="M-98 77 Q0 96 98 77" stroke="#fff4dd" stroke-width="2" fill="none"/>
+    </g>
+    <g id="arrow" fill="none" stroke="#ff9168" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-22 0 H21 M10 -11 L21 0 10 11"/>
+    </g>
+    <g id="shadow">
+      <ellipse rx="101" ry="9" fill="#091426"/>
+      <ellipse rx="61" ry="6" fill="#030b18"/>
+    </g>
+  </defs>
+
+  <rect width="1240" height="480" fill="#101f34"/>
+  <g transform="translate(52 42)" fill="#fff3dc" fill-rule="evenodd">
+    <path d="M0 0 H54 V13 H15 V28 H47 V41 H15 V67 H0Z"/>
+    <path d="M99 0 A33.5 33.5 0 1 1 99 67 A33.5 33.5 0 1 1 99 0 M99 14 A19.5 19.5 0 1 0 99 53 A19.5 19.5 0 1 0 99 14"/>
+    <path d="M148 0 H178 C209 0 212 36 191 43 L210 67 H192 L175 46 H163 V67 H148Z M163 13 V33 H177 C192 33 192 13 177 13Z"/>
+    <path d="M223 67 V0 H238 L259 33 280 0 H295 V67 H280 V24 L259 56 238 24 V67Z"/>
+    <path d="M307 67 L335 0 H352 L380 67 H364 L358 52 H329 L323 67Z M334 39 H353 L343.5 15Z"/>
+    <circle cx="398" cy="59" r="8" fill="#ff9168"/>
+  </g>
+  <text x="1187" y="91" fill="#eedfc9" font-family="Georgia, serif" font-size="33" text-anchor="end">Visual edit transfer from one demonstration</text>
+  <g stroke="#415165" fill="none">
+    <path d="M52 144 H1188 M620 184 V438"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="3.1" fill="#a4bdcb" text-anchor="middle">
+    <text x="328" y="195">DEMONSTRATION</text>
+    <text x="908" y="195">TRANSFER</text>
+  </g>
+  <g transform="translate(182 219)">
+    <use xlink:href="#shadow" y="217"/>
+    <use xlink:href="#vase" fill="url(#clay)"/>
+    <use xlink:href="#tallLip"/>
+  </g>
+  <use xlink:href="#arrow" transform="translate(328 339)"/>
+  <g transform="translate(474 219)">
+    <use xlink:href="#shadow" y="217"/>
+    <use xlink:href="#vase" fill="url(#clay)"/>
+    <g clip-path="url(#tall)"><use xlink:href="#landscape" transform="scale(.76 1)"/></g>
+    <use xlink:href="#vase" fill="url(#shade)"/>
+    <use xlink:href="#tallLip"/>
+  </g>
+  <g transform="translate(743 219)">
+    <use xlink:href="#shadow" y="217"/>
+    <use xlink:href="#handle"/>
+    <use xlink:href="#jug" fill="url(#clay)"/>
+    <use xlink:href="#roundLip"/>
+  </g>
+  <use xlink:href="#arrow" transform="translate(916 339)"/>
+  <g transform="translate(1043 219)">
+    <use xlink:href="#shadow" y="217"/>
+    <use xlink:href="#handle"/>
+    <use xlink:href="#jug" fill="url(#clay)"/>
+    <g clip-path="url(#round)"><use xlink:href="#landscape" transform="translate(0 10) scale(1 .96)"/></g>
+    <use xlink:href="#jug" fill="url(#shade)"/>
+    <use xlink:href="#roundLip"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398" role="img" aria-labelledby="title description">
+  <title id="title">Paired local scores, V3 Analytical minus V2</title>
+  <desc id="description">Horizontal intervals show the middle 95 percent of whole-family resamples. The pooled difference is positive. Both the pooled and later ranges include zero.</desc>
+  <rect width="1200" height="398" fill="#101f34"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="52" font-size="29" font-weight="bold" fill="#fff3dc">V3 Analytical − V2</text>
+    <text x="1156" y="51" font-size="21" fill="#b9cfdf" text-anchor="end">Local score difference  ·  Family resampling</text>
+    <path d="M44 80 H1156" fill="none" stroke="#415165"/>
+    <g stroke="#415165" stroke-dasharray="4 6" fill="none">
+      <path d="M284 105V318 M457 105V318 M803 105V318 M976 105V318"/>
+    </g>
+    <path d="M630 101 V321" stroke="#fff3dc" stroke-width="1.8"/>
+    <g transform="translate(0 136)">
+      <text x="44" y="8" fill="#fff3dc" font-weight="bold" font-size="24">Pooled</text>
+      <text x="225" y="7" fill="#bad0df" text-anchor="end" font-size="21">n = 99</text>
+      <path d="M615.09 0H872.94 M615.09 -9 v18 M872.94 -9 v18" stroke="#ff9168" fill="none" stroke-width="4"/>
+      <circle cx="750.65" r="11" fill="#ff9168" stroke="#101f34" stroke-width="3"/>
+      <text x="1156" y="8" fill="#ffab8b" font-size="24" font-weight="bold" text-anchor="end">+0.00697</text>
+    </g>
+    <g transform="translate(0 213)">
+      <text x="44" y="8" fill="#fff3dc" font-weight="bold" font-size="24">Earlier</text>
+      <text x="225" y="7" fill="#bad0df" text-anchor="end" font-size="21">n = 60</text>
+      <path d="M690.60 0H903.49 M690.60 -9 v18 M903.49 -9 v18" stroke="#86c8cb" fill="none" stroke-width="4"/>
+      <circle cx="802.12" r="11" fill="#86c8cb" stroke="#101f34" stroke-width="3"/>
+      <text x="1156" y="8" fill="#c3dfe4" font-size="24" font-weight="bold" text-anchor="end">+0.00995</text>
+    </g>
+    <g transform="translate(0 290)">
+      <text x="44" y="8" fill="#fff3dc" font-weight="bold" font-size="24">Later</text>
+      <text x="225" y="7" fill="#bad0df" text-anchor="end" font-size="21">n = 39</text>
+      <path d="M375.77 0H943.47 M375.77 -9 v18 M943.47 -9 v18" stroke="#86c8cb" fill="none" stroke-width="4"/>
+      <circle cx="671.45" r="11" fill="#86c8cb" stroke="#101f34" stroke-width="3"/>
+      <text x="1156" y="8" fill="#c3dfe4" font-size="24" font-weight="bold" text-anchor="end">+0.00240</text>
+    </g>
+    <g font-size="21" text-anchor="middle" fill="#bad0df">
+      <text x="284" y="359">−0.02</text><text x="457" y="359">−0.01</text>
+      <text x="630" y="359" fill="#fff3dc">0</text>
+      <text x="803" y="359">+0.01</text><text x="976" y="359">+0.02</text>
+    </g>
+  </g>
+</svg>

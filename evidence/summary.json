@@ -1,0 +1,125 @@
+{
+  "local_reconstruction": {
+    "episodes": 99,
+    "folds": 5,
+    "means": [
+      {
+        "configuration": "V1",
+        "location": 0.82557115,
+        "transfer": 0.50449419,
+        "preservation": 0.92510045,
+        "overall": 0.68493855
+      },
+      {
+        "configuration": "V2",
+        "location": 0.86835531,
+        "transfer": 0.61580926,
+        "preservation": 0.94966489,
+        "overall": 0.75834417
+      },
+      {
+        "configuration": "V3 Integrated",
+        "location": 0.87622931,
+        "transfer": 0.61765221,
+        "preservation": 0.94559043,
+        "overall": 0.76081299
+      },
+      {
+        "configuration": "V3 Analytical",
+        "location": 0.87622931,
+        "transfer": 0.62592093,
+        "preservation": 0.94744376,
+        "overall": 0.76531801
+      }
+    ],
+    "paired_comparisons": [
+      {
+        "cohort": "pooled",
+        "episodes": 99,
+        "families": 55,
+        "wins": 53,
+        "losses": 46,
+        "family_range": [
+          -0.00086172,
+          0.0140428
+        ],
+        "leave_one_family_out": [
+          0.00506315,
+          0.00908815
+        ],
+        "substitutions": 6,
+        "integrated_minus_analytical": -0.00450502,
+        "analytical_minus_v2": 0.0069738,
+        "weighted_location_delta": 0.0023622,
+        "weighted_image_delta": 0.00461161,
+        "center_crop_delta": 0.00427597
+      },
+      {
+        "cohort": "earlier",
+        "episodes": 60,
+        "families": 33,
+        "wins": 30,
+        "losses": 30,
+        "family_range": [
+          0.00350284,
+          0.01580884
+        ],
+        "leave_one_family_out": [
+          0.00849154,
+          0.01079307
+        ],
+        "substitutions": 4,
+        "integrated_minus_analytical": -0.0034305,
+        "analytical_minus_v2": 0.00994941,
+        "weighted_location_delta": 0.00553803,
+        "weighted_image_delta": 0.00441139,
+        "center_crop_delta": 0.00799518
+      },
+      {
+        "cohort": "later",
+        "episodes": 39,
+        "families": 22,
+        "wins": 23,
+        "losses": 16,
+        "family_range": [
+          -0.01469521,
+          0.01811939
+        ],
+        "leave_one_family_out": [
+          -0.002652,
+          0.00772826
+        ],
+        "substitutions": 2,
+        "integrated_minus_analytical": -0.00615813,
+        "analytical_minus_v2": 0.00239594,
+        "weighted_location_delta": -0.00252369,
+        "weighted_image_delta": 0.00491963,
+        "center_crop_delta": -0.00144589
+      }
+    ],
+    "resampling": {
+      "unit": "subject family",
+      "draws": 10000,
+      "percentiles": [
+        2.5,
+        97.5
+      ],
+      "weighting": "episode",
+      "seed": 35872
+    }
+  },
+  "delivery": {
+    "rows": 99,
+    "minimax_replays": 99,
+    "protected_pixels": 5538526,
+    "changed_outside_intervention": 0
+  },
+  "competition": {
+    "benchmark": "CH2",
+    "configuration": "V3 Analytical",
+    "team": "FM",
+    "private_score": 0.68854,
+    "rank": 6,
+    "source": "Team-reported private leaderboard result"
+  }
+}

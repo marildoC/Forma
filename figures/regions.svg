@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="403" viewBox="0 0 1200 403" role="img" aria-labelledby="title description">
+  <title id="title">One object, three different spatial questions</title>
+  <desc id="description">A schematic of a vessel receiving a new handle. The first view locates the original vessel. The second shows uncertainty at the rim and sides. The third marks an allowed edit region extending outside the original silhouette.</desc>
+  <defs>
+    <linearGradient id="clay">
+      <stop stop-color="#b0c1c6"/><stop offset=".35" stop-color="#f8fcf8"/>
+      <stop offset=".74" stop-color="#d5e0dc"/><stop offset="1" stop-color="#a1b6c1"/>
+    </linearGradient>
+    <path id="pot" d="M-64 44 Q-47 64 -69 91 C-109 139 -83 187 -50 213 Q-44 219 0 219 Q44 219 50 213 C83 187 109 139 69 91 Q47 64 57 44 Q40 23 -64 44Z"/>
+    <g id="body">
+      <ellipse cx="0" cy="217" rx="98" ry="8" fill="#daceb5" opacity=".8"/>
+      <use xlink:href="#pot" fill="url(#clay)" stroke="#5d7781" stroke-width="1.8"/>
+      <path d="M-64 44 Q-49 28 18 34 Q66 36 57 44 Q27 58 -64 44" fill="#fffdf3" stroke="#64808b" stroke-width="1.6"/>
+      <path d="M-56 43 Q-38 32 20 37 Q68 39 42 45 Q12 51 -56 43" fill="#64808b"/>
+      <path d="M-56 55 Q0 66 54 55" stroke="#829695" opacity=".75" fill="none"/>
+    </g>
+  </defs>
+  <rect width="1200" height="403" fill="#f6f1e7"/>
+  <g stroke="#d8cfbe" stroke-width="1.5" fill="none"><path d="M400 34 V368 M800 34 V368"/></g>
+  <g transform="translate(200 66)">
+    <use xlink:href="#body"/>
+    <path d="M-134 134 H134 M0 6 V237" stroke="#0a506b" stroke-width="1.6" stroke-dasharray="5 6" fill="none"/>
+    <circle cy="134" r="13" fill="#fffefa" stroke="#123b5a" stroke-width="3"/><circle cy="134" r="6" fill="#123b5a"/>
+  </g>
+  <g transform="translate(600 66)">
+    <use xlink:href="#body"/>
+    <g fill="none" stroke-width="3">
+      <use xlink:href="#pot" stroke="#2e8c89" transform="translate(0 -10) scale(1.09 1.08)" stroke-dasharray="8 5"/>
+      <use xlink:href="#pot" stroke="#3054af"/>
+      <use xlink:href="#pot" stroke="#3054af" transform="translate(0 10) scale(.91 .91)" stroke-dasharray="4 5"/>
+    </g>
+  </g>
+  <g transform="translate(977 66)">
+    <use xlink:href="#body"/>
+    <path d="M60 75 C152 25 172 149 79 175" fill="none" stroke="#ffba84" stroke-linecap="round" stroke-width="49" opacity=".83"/>
+    <path d="M60 75 C152 25 172 149 79 175" fill="none" stroke="#c34822" stroke-linecap="round" stroke-width="21"/>
+    <path d="M61 71 C152 22 166 145 79 170" fill="none" stroke="#f4884d" stroke-linecap="round" stroke-width="9"/>
+    <use xlink:href="#pot" fill="none" stroke="#34465c" stroke-dasharray="4 5" stroke-width="2"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#101f34" font-weight="bold" text-anchor="middle">
+    <text x="200" y="58">Location</text>
+    <text x="600" y="58">Observation</text>
+    <text x="1000" y="58">Intervention</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#314560" text-anchor="middle">
+    <text x="200" y="352">Where is the original object?</text>
+    <text x="600" y="352">Which contours are plausible?</text>
+    <text x="1000" y="352">Where may pixels change?</text>
+  </g>
+</svg>
